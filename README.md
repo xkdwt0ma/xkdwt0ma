@@ -1,71 +1,89 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/e0915793-0c83-40f4-9ada-6c6297d0e54c" width="100%" /><br>
-  ◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+  <img src="<img width="1198" height="469" alt="image" src="https://github.com/user-attachments/assets/a95899ed-ef4f-45e5-94c4-56a7a202194d" />
+" width="65%" />
 </div>
 
-<br>
+<br><br><br>
 
 <div align="center">
-  hi there, thank you for visiting my profile<br>
-  ▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚
+  <img src="<img width="736" height="414" alt="d92f15e608805b796b8ade69ddac840f" src="https://github.com/user-attachments/assets/23af630f-580f-4b74-94b9-9dac252b9fd1" />
+" width="100%" />
 </div>
 
-<br>
-
 <div align="center">
-  <b>You call me Toma</b><br>
-  <b>age:</b> 15<br>
-  <b>pronouns:</b> she/her<br>
-  <b>birthday:</b> 14/09<br>
-  <b>Bisexual</b><br>
-  <b>mbti:</b> INFP-T<br>
-  <b>enneagram:</b> SP4w5<br>
-  <b>color:</b> ❤️💛💚<br>
-  <b>country:</b> VN<br>
+˚.𓏲 ˖𓆝 𓆟 𓆞
 </div>
 
-<br>
-
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/72edc64f-7658-4cbe-86df-f449c81d5bd5" width="80%" /><br>
-  ▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚
+  Toma - Bisexual - INFP-T - sp4w5<br>
+  age 15 - 🩵🤍❤️ - cat lover - vietnamese<br>
+  multi fandom - multi shipper<br>
+  <i>introvert - a bit chaotic at times - envy</i>
 </div>
 
-<br>
+<div align="center">
+𓂃𓂃𓂃𓂃𓊝𓂃𓂃𓂃𓂃
+</div>
 
 <div align="center">
-  <b>safe/safevietnamese server only</b><br>
+  <img src="<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/43d6f18e-f9e1-4161-8d28-8a7612078cbc" />
+" width="75%" />
+</div>
+
+<div align="center">
+  <b>safe / safevietnamese server only</b><br>
   &gt;&gt; c+h freely<br>
   &gt;&gt; late respond<br>
   &gt;&gt; w2i plz<br>
   &gt;&gt; Do not copy/reup my skin<br>
-  &gt;&gt; <i><b>I can say a little English w some slang words, I still learn English</b></i><br>
+  &gt;&gt; <i><b>I WANNA HAVE FOREIGN FRIENDS, PLS BE MY FRIEND!</b></i><br>
+  &gt;&gt; <i><b>I can speak a little English w some slang words, I'm still improving my English</b></i><br>
   &gt;&gt; <i><b>I'm comfortable w u</b></i><br>
   &gt;&gt; <i><b>U can joke around with me, but don’t cross the line if we aren’t close enough yet.</b></i><br>
   &gt;&gt; <i><b>No adult content/topic when playing w me plz</b></i><br>
-  ◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+  <br><br>
 </div>
 
-<br>
-
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/edf301da-46b0-4eab-a2d6-fd52040c41ea" width="70%" /><br>
-  ▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚
+⋆｡𖦹 ˚ 𓇼 ˚｡⋆
 </div>
 
-<br>
+<div align="center">
+  <img src="<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/e9d60720-a55a-4e51-9018-ddb4d383e069" />
+" width="75%" />
+</div>
 
 <div align="center">
-  <b>Best friends</b><br>
+  <b>MY FRIENDS</b><br>
   Seraph . Cloudy <b>(my perfect husband)</b><br>
   Jrey<br>
-  Viguel<br>
-  ◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+  Viguel
 </div>
 
-<br>
+<div align="center">
+.˚𓇼𖦹𓇼₊˚
+</div>
 
 <div align="center">
-  <a href="https://colormytree.me/2026/01MABEW2TF8331FF6RW7WY9MCV">🎄 <b>PLS DECOR MY TREE</b></a><br>
-  ▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚▚
+  <a href=""C:\Users\Admin\Downloads\killer meme.mp4"">
+    <img src=""C:\Users\Admin\Downloads\killer meme.mp4"" width="70%" />
+  </a><br>
+  <b>I love killer (≧∇≦)</b>
+</div>
+
+<div align="center">
+⁺.₊⋆ ☀︎ ⋆⁺.☼ 
+</div>
+
+<div align="center">
+  <a href="https://colormytree.me/2026/01MABEW2TF8331FF6RW7WY9MCV">🎄 <b>PLS DECOR MY TREE</b></a>
+</div>
+
+<div align="center">
+𓆝 𓆟 𓆞 𓆝 𓆟
+</div>
+
+<div align="center">
+  <img src="<img width="1198" height="469" alt="image" src="https://github.com/user-attachments/assets/52678f82-12e0-4815-a3fd-8e5201c23415" />
+" width="75%" />
 </div>

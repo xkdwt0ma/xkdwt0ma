@@ -32,18 +32,19 @@
 </div>
 
 <div align="center">
-  <b>safe / safevietnamese server only</b><br>
-  &gt;&gt; c+h freely<br>
-  &gt;&gt; late respond<br>
-  &gt;&gt; w2i plz<br>
-  &gt;&gt; Do not copy/reup my skin<br>
-  &gt;&gt; <i><b>I WANNA HAVE FOREIGN FRIENDS, PLS BE MY FRIEND!</b></i><br>
-  &gt;&gt; <i><b>I can speak a little English w some slang words, I'm still improving my English</b></i><br>
-  &gt;&gt; <i><b>I'm comfortable w u</b></i><br>
-  &gt;&gt; <i><b>U can joke around with me, but don’t cross the line if we aren’t close enough yet.</b></i><br>
-  &gt;&gt; <i><b>No adult content/topic when playing w me plz</b></i><br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=1&pause=99999&repeat=false&color=7CC6FE&center=true&vCenter=true&width=420&lines=safe+%2F+safevietnamese+server+only" alt="safe / safevietnamese server only" /><br>
+  c+h freely<br>
+  late respond<br>
+  w2i plz<br>
+  Do not copy/reup my skin<br><br>
+  <img src="https://img.shields.io/badge/I%20WANNA%20HAVE%20FOREIGN%20FRIENDS%2C%20PLS%20BE%20MY%20FRIEND!-1D4E89?style=for-the-badge" /><br><br>
+  <i><b>I can speak a little English w some slang words, I'm still improving my English</b></i><br>
+  <i><b>I'm comfortable w u</b></i><br>
+  <i><b>U can joke around with me, but don’t cross the line if we aren’t close enough yet.</b></i><br>
+  <i><b>No adult content/topic when playing w me plz</b></i><br>
   <br><br>
 </div>
+
 
 <div align="center">
 ⋆｡𖦹 ˚ 𓇼 ˚｡⋆

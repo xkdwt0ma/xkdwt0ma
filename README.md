@@ -54,10 +54,6 @@
 <br>
 </div>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/PINK%20LIST-7CC6FE?style=for-the-badge" />
-</div>
-
 <br>
 
 <div align="center">

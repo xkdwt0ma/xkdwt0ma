@@ -55,8 +55,8 @@
 </div>
 
 <div align="center">
-  <b>PINK LIST</b><br>
-  Seraph . Cloudy <b>(my perfect husband)</b><br>
+  <img src="https://img.shields.io/badge/PINK%20LIST-FF8FAB?style=for-the-badge" />
+  Seraph . Cloudy <b><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=7CC6FE&center=true&vCenter=true&width=360&lines=(my+perfect+husband)" alt="(my perfect husband)" /></b><br>
   Jrey<br>
   Viguel
 </div>
@@ -70,7 +70,10 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7560b91d-7abd-4a87-8681-be4873235c4f" />
  <br>
-  <b>I love murder time trio (≧∇≦)</b>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=7CC6FE&center=true&vCenter=true&width=480&lines=I+love+Murder+Time+Trio+(%E2%89%A7%E2%88%87%E2%89%A6)%EF%BE%89" alt="I love Murder Time Trio (≧∇≦)" />
+</div>
+
 </div>
 
 <br>

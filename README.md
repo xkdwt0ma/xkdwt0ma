@@ -55,11 +55,13 @@
 </div>
 
 <div align="center">
-  <b>MY FRIENDS</b><br>
+  <b>PINK LIST</b><br>
   Seraph . Cloudy <b>(my perfect husband)</b><br>
   Jrey<br>
   Viguel
 </div>
+
+<br>
 
 <div align="center">
 .˚𓇼𖦹𓇼₊˚
@@ -68,17 +70,23 @@
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7560b91d-7abd-4a87-8681-be4873235c4f" />
  <br>
-  <b>I love killer (≧∇≦)</b>
+  <b>I love murder time trio (≧∇≦)</b>
 </div>
+
+<br>
 
 <div align="center">
 ⁺.₊⋆ ☀︎ ⋆⁺.☼ 
+
 <br>
+
 </div>
 
 <div align="center">
   <a href="https://colormytree.me/2026/01MABEW2TF8331FF6RW7WY9MCV">🎄 <b>PLS DECOR MY TREE</b></a>
+  
 <br>
+
 </div>
 
 <div align="center">

@@ -1,13 +1,11 @@
 <div align="center">
-  <img src="<img width="1198" height="469" alt="image" src="https://github.com/user-attachments/assets/a95899ed-ef4f-45e5-94c4-56a7a202194d" />
-" width="65%" />
+  <img src="https://github.com/user-attachments/assets/a95899ed-ef4f-45e5-94c4-56a7a202194d" width="65%" />
 </div>
 
 <br><br><br>
 
 <div align="center">
-  <img src="<img width="736" height="414" alt="d92f15e608805b796b8ade69ddac840f" src="https://github.com/user-attachments/assets/23af630f-580f-4b74-94b9-9dac252b9fd1" />
-" width="100%" />
+  <img src="https://github.com/user-attachments/assets/23af630f-580f-4b74-94b9-9dac252b9fd1" width="100%" />
 </div>
 
 <div align="center">
@@ -26,8 +24,7 @@
 </div>
 
 <div align="center">
-  <img src="<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/43d6f18e-f9e1-4161-8d28-8a7612078cbc" />
-" width="75%" />
+  <img src="https://github.com/user-attachments/assets/cc5e0be4-a335-4500-878e-9aefb2f208ad" width="75%" />
 </div>
 
 <div align="center">
@@ -49,8 +46,7 @@
 </div>
 
 <div align="center">
-  <img src="<img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/e9d60720-a55a-4e51-9018-ddb4d383e069" />
-" width="75%" />
+  <img src="https://github.com/user-attachments/assets/6a998cbc-3af5-46b6-8220-56556bc751f5" width="75%" />
 </div>
 
 <div align="center">
@@ -65,9 +61,7 @@
 </div>
 
 <div align="center">
-  <a href=""C:\Users\Admin\Downloads\killer meme.mp4"">
-    <img src=""C:\Users\Admin\Downloads\killer meme.mp4"" width="70%" />
-  </a><br>
+  <img src="https://github.com/user-attachments/assets/6e9710e3-27dc-445e-95de-7afa79f48e85" width="70%" /><br>
   <b>I love killer (≧∇≦)</b>
 </div>
 
@@ -83,7 +77,3 @@
 𓆝 𓆟 𓆞 𓆝 𓆟
 </div>
 
-<div align="center">
-  <img src="<img width="1198" height="469" alt="image" src="https://github.com/user-attachments/assets/52678f82-12e0-4815-a3fd-8e5201c23415" />
-" width="75%" />
-</div>

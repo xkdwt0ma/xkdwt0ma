@@ -55,8 +55,9 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/PINK%20LIST-FF8FAB?style=for-the-badge" />
-  Seraph . Cloudy <b><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=7CC6FE&center=true&vCenter=true&width=360&lines=(my+perfect+husband)" alt="(my perfect husband)" /></b><br>
+  <img src="https://img.shields.io/badge/PINK%20LIST-7CC6FE?style=for-the-badge" />
+</div>
+  Seraph . Cloudy<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=7CC6FE&center=true&vCenter=true&width=360&lines=(my+perfect+husband)" alt="(my perfect husband)" />
   Jrey<br>
   Viguel
 </div>

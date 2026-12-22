@@ -8,6 +8,8 @@
   <img src="https://github.com/user-attachments/assets/374b5f56-faa2-42b2-95bf-1ee52948f435" />
 </div>
 
+<br><br>
+
 <div align="center">
 ˚.𓏲 ˖𓆝 𓆟 𓆞
 </div>
@@ -22,6 +24,8 @@
 <div align="center">
 𓂃𓂃𓂃𓂃𓊝𓂃𓂃𓂃𓂃
 </div>
+
+<br>
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/86dfbf95-142a-49d3-bbcd-d0ba3ebf3f03" />
@@ -47,6 +51,7 @@
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/e74ecbb8-c7c3-4649-9ff8-f4da48369ebc" />
+<br>
 </div>
 
 <div align="center">
@@ -68,15 +73,19 @@
 
 <div align="center">
 ⁺.₊⋆ ☀︎ ⋆⁺.☼ 
+<br>
 </div>
 
 <div align="center">
   <a href="https://colormytree.me/2026/01MABEW2TF8331FF6RW7WY9MCV">🎄 <b>PLS DECOR MY TREE</b></a>
+<br>
 </div>
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/4c42df27-7018-412d-bf62-5d7d4a34f944" />
-<br>
 </div>
+
+<br><br><br>
+
 <div align="center">
 𓆝 𓆟 𓆞 𓆝 𓆟

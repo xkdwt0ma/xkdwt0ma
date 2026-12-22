@@ -83,12 +83,12 @@
 <div align="center">
 ⁺.₊⋆ ☀︎ ⋆⁺.☼ 
 
-<br>
+<br><br>
 
 </div>
 
 <div align="center">
-  <a href="https://colormytree.me/2026/01MABEW2TF8331FF6RW7WY9MCV">🎄 <b>PLS DECOR MY TREE</b></a>
+  <a href="https://colormytree.me/2026/01MABEW2TF8331FF6RW7WY9MCV">🎄 <b>PLS COLOR MY TREE</b></a>
   
 <br>
 

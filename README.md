@@ -1,11 +1,13 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a95899ed-ef4f-45e5-94c4-56a7a202194d" width="65%" />
+  <img src="https://github.com/user-attachments/assets/857fd009-95ef-4983-9ba0-846b7ef7aa40" />
+" width="100%" />
 </div>
 
 <br><br><br>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/23af630f-580f-4b74-94b9-9dac252b9fd1" width="100%" />
+  <img src="https://github.com/user-attachments/assets/374b5f56-faa2-42b2-95bf-1ee52948f435" />
+ width="80%" />
 </div>
 
 <div align="center">
@@ -24,7 +26,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/cc5e0be4-a335-4500-878e-9aefb2f208ad" width="75%" />
+  <img src="https://github.com/user-attachments/assets/86dfbf95-142a-49d3-bbcd-d0ba3ebf3f03" />
+" width="70%" />
 </div>
 
 <div align="center">
@@ -46,7 +49,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6a998cbc-3af5-46b6-8220-56556bc751f5" width="75%" />
+  <img src="https://github.com/user-attachments/assets/e74ecbb8-c7c3-4649-9ff8-f4da48369ebc" />
+" width="70%" />
 </div>
 
 <div align="center">
@@ -61,7 +65,8 @@
 </div>
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6e9710e3-27dc-445e-95de-7afa79f48e85" width="70%" /><br>
+  <img src="https://github.com/user-attachments/assets/7560b91d-7abd-4a87-8681-be4873235c4f" />
+" width="70%" /><br>
   <b>I love killer (≧∇≦)</b>
 </div>
 
@@ -74,6 +79,8 @@
 </div>
 
 <div align="center">
-𓆝 𓆟 𓆞 𓆝 𓆟
+  <img src="https://github.com/user-attachments/assets/4c42df27-7018-412d-bf62-5d7d4a34f944" />
+" width="100%" /><br>
 </div>
-
+<div align="center">
+𓆝 𓆟 𓆞 𓆝 𓆟

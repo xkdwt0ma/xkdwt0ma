@@ -2,7 +2,7 @@
 
 <img src="https://files.catbox.moe/5m5opb.png" width="100%" alt="top lace">
 
-<img align="left" src="https://files.catbox.moe/v5pops.png" width="44%" alt="avt roblox picture">
+<img align="left" src="https://files.catbox.moe/v5pops.png" width="50%" alt="avt roblox picture">
 
 <p align="center">
   <a href="https://xkdwt0ma.straw.page"><img src="https://files.catbox.moe/g3ok8n.png" width="44%" alt="strawpage"></a><br>

@@ -26,22 +26,23 @@
   </tr>
 </table>
 
-<img src="https://files.catbox.moe/12via5.png" width="90%" alt="divider">
+<img src="https://files.catbox.moe/12via5.png" width="100%" alt="divider">
 
 <table>
   <tr>
-    <td valign="middle" align="center" width="42%">
-      <img src="https://files.catbox.moe/7njz8n.png" width="100%" alt="text">
+    <td valign="middle" align="center" width="38%">
+      <img src="https://files.catbox.moe/7njz8n.png" width="100%" alt="fav music">
     </td>
-    <td valign="middle" align="center" width="58%">
-      <a href="https://open.spotify.com/track/2tpWs6GOxAOeditor"></a>
+    <td valign="middle" align="center" width="62%">
+      <a href="https://www.last.fm/user/KDwToma">
+        <img src="https://lastfm-recently-played.vercel.app/api?user=KDwToma&count=1&show_user=false&width=600" width="100%" alt="Last.fm Recent Track">
+      </a>
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="https://files.catbox.moe/qlsa2g.png" width="100%" alt="bottom lace">
+<img src="https://files.catbox.moe/7spiut.png" width="100%" alt="bottom lace">
 
 </div>
-

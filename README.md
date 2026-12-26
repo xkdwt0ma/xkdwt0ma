@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://files.catbox.moe/qlsa2g.png" width="100%" alt="top lace">
+<img src="https://files.catbox.moe/5m5opb.png" width="100%" alt="top lace">
 
 <br>
 
@@ -17,7 +17,7 @@
 
 <br clear="left"/>
 
-<img src="https://files.catbox.moe/12via5.png" width="100%" alt="divider">
+<img src="https://files.catbox.moe/eiw211.png" width="100%" alt="divider">
 
 <img src="https://files.catbox.moe/7njz8n.png" width="28%" alt="fav music">
 

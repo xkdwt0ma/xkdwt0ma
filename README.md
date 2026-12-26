@@ -17,14 +17,14 @@
 
 <br clear="left"/>
 
-<img src="https://files.catbox.moe/eiw211.png" width="100%" alt="divider">
+<img src="https://files.catbox.moe/12via5.png" width="100%" alt="divider">
 
-<img src="https://files.catbox.moe/jpnkn1.png" width="28%" alt="fav music">
+<img src="https://files.catbox.moe/jpnkn1.png" width="50%" alt="fav music">
 
 <a href="https://www.last.fm/user/KDwToma">
   <img src="https://lastfm-recently-played.vercel.app/api?user=KDwToma&count=1&show_user=false&width=800" width="100%" alt="Last.fm Recent Track">
 </a>
 
-<img src="https://files.catbox.moe/7spiut.png" width="100%" alt="bottom lace">
+<img src="https://files.catbox.moe/eiw211.png" width="100%" alt="bottom lace">
 
 </div>

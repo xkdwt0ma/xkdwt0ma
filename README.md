@@ -34,7 +34,7 @@
       <img src="https://files.catbox.moe/7njz8n.png" width="100%" alt="text">
     </td>
     <td valign="middle" align="center" width="58%">
-      <a href="https://open.spotify.com/track/2tpWs6GOxAOeditor">https://open.spotify.com/track/2tpWs6GOxAOeditor</a>
+      <a href="https://open.spotify.com/track/2tpWs6GOxAOeditor"></a>
     </td>
   </tr>
 </table>
